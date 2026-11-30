@@ -1,13 +1,13 @@
 # SMARD Analysis
-A small project I did to get familiar with Python for data analysis, using public data on the German electricity market. AI tools were used during the project.
+A small project I did to understand the basics of Python for data analysis with the help of AI (Claude), using public data on the German electricity market. It is, of course, not meant to be a complete analysis and, as a learning project, it may contain mistakes; the focus was on getting familiar with Python and on working with AI. 
 
-The notebooks are commented in German. Code and plots are in English.
+The notebooks are commented in German; code and plots are in English.
 
 ## Data
 
 Hourly data from [SMARD](https://www.smard.de) (Bundesnetzagentur): day-ahead prices for DE/LU and AT, grid load, residual load, wind and solar generation, and wind and solar forecasts.
 
-The data is downloaded via the public SMARD API in `01_loading_data.ipynb` and is not included in this repository.
+The data is downloaded via the public SMARD API in `01_loading_data.ipynb` and is not included in this repository. Source: Bundesnetzagentur | SMARD.de, licensed under CC BY 4.0.
 
 
 ## Notebooks
