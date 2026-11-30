@@ -8,7 +8,7 @@ The notebooks are commented in German. Code and plots are in English.
 Hourly data from [SMARD](https://www.smard.de) (Bundesnetzagentur): day-ahead prices for DE/LU and AT, grid load, residual load, wind and solar generation, and wind and solar forecasts.
 
 The data is downloaded via the public SMARD API in `01_loading_data.ipynb` and is not included in this repository.
-Source: Bundesnetzagentur | SMARD.de, licensed under CC BY 4.0.
+
 
 ## Notebooks
 
@@ -19,19 +19,3 @@ Source: Bundesnetzagentur | SMARD.de, licensed under CC BY 4.0.
 | `03_price_drivers` | Regressions of the price on residual load, wind and solar; negative prices |
 | `04_time_series` | Seasonal decomposition, stationarity tests, autocorrelation, volatility (GARCH) |
 | `05_forecasting` | Day-ahead price forecast with naive benchmarks, linear regression and gradient boosting |
-
-## Structure
-
-```
-notebooks/   analysis notebooks 01 to 05
-src/         helper functions (data download, data quality check)
-data/        local data (not tracked)
-```
-
-## Setup
-
-```
-pip install -r requirements.txt
-```
-
-Then run the notebooks in order, starting with `01_loading_data.ipynb`.
